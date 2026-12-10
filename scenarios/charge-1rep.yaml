@@ -1,0 +1,17 @@
+# Scénario trivial : vérifie que toute la chaîne fonctionne.
+name: charge-1rep
+job_name: chaos-k3s         # un job de ce nom déjà lancé est réutilisé
+site: nantes
+cluster: econome            # 3 nœuds : master, edge, cloud
+walltime: "2:00:00"
+environment: debian13-nfs   # voir : kaenv3 -l
+k3s_version: v1.37.2+k3s1
+
+edge_replicas: 1
+edge_cpu: "1"               # CPU alloués à chaque réplique
+fake_inference_ms: 30       # temps CPU par image du service factice (avant YOLO)
+
+cameras: 4
+fps: 15
+frame_kb: 50
+duration_s: 120

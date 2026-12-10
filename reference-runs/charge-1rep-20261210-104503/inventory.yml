@@ -1,0 +1,7 @@
+control:
+  hosts:
+    econome-1.nantes.grid5000.fr:
+      ansible_python_interpreter: /usr/bin/python3
+      ansible_ssh_common_args: -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null
+        -o LogLevel=ERROR -o BatchMode=yes -o ConnectTimeout=5 -o ServerAliveInterval=15
+      ansible_user: root

@@ -1,0 +1,29 @@
+{
+  "images": 7200,
+  "success": 1.0,
+  "p95_ms": 101.18,
+  "windows": [
+    {
+      "start_s": 0,
+      "p95_ms": 98.7,
+      "success": 1.0,
+      "slo_ok": true
+    },
+    {
+      "start_s": 60,
+      "p95_ms": 102.93,
+      "success": 1.0,
+      "slo_ok": true
+    }
+  ],
+  "slo_measured": [
+    "latence",
+    "succès"
+  ],
+  "nodes": [
+    "econome-13.nantes.grid5000.fr",
+    "econome-18.nantes.grid5000.fr",
+    "econome-6.nantes.grid5000.fr"
+  ],
+  "total_min": 6.5
+}

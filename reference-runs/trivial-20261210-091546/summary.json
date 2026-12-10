@@ -1,0 +1,47 @@
+{
+  "images": 1500,
+  "success": 1.0,
+  "p95_ms": 33.18,
+  "windows": [
+    {
+      "start_s": 0,
+      "p95_ms": 33.11,
+      "success": 1.0,
+      "slo_ok": true
+    },
+    {
+      "start_s": 60,
+      "p95_ms": 33.17,
+      "success": 1.0,
+      "slo_ok": true
+    },
+    {
+      "start_s": 120,
+      "p95_ms": 33.19,
+      "success": 1.0,
+      "slo_ok": true
+    },
+    {
+      "start_s": 180,
+      "p95_ms": 33.17,
+      "success": 1.0,
+      "slo_ok": true
+    },
+    {
+      "start_s": 240,
+      "p95_ms": 33.22,
+      "success": 1.0,
+      "slo_ok": true
+    }
+  ],
+  "slo_measured": [
+    "latence",
+    "succès"
+  ],
+  "nodes": [
+    "econome-1.nantes.grid5000.fr",
+    "econome-20.nantes.grid5000.fr",
+    "econome-22.nantes.grid5000.fr"
+  ],
+  "total_min": 5.6
+}

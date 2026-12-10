@@ -1,0 +1,3 @@
+enoslib>=10.9
+PyYAML
+matplotlib
